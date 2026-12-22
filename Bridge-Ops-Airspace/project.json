@@ -1,0 +1,173 @@
+{
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "title": "Bridge Ops – Airspace",
+  "type": "web",
+  "description": "Companion for a second screen: large live radar with coastlines, airfields, traffic list and details on click. Needs your own ADS-B proxy (adsb.php, see PROXY-HOSTING.txt).",
+  "tags": [
+    "Technology"
+  ],
+  "visibility": "private",
+  "general": {
+    "supportsaudioprocessing": false,
+    "properties": {
+      "lang": {
+        "order": 100,
+        "text": "Language",
+        "type": "combo",
+        "value": "1",
+        "options": [
+          {
+            "label": "Deutsch",
+            "value": "0"
+          },
+          {
+            "label": "English",
+            "value": "1"
+          }
+        ]
+      },
+      "units": {
+        "order": 101,
+        "text": "Units",
+        "type": "combo",
+        "value": "0",
+        "options": [
+          {
+            "label": "Metric (°C, km/h, km)",
+            "value": "0"
+          },
+          {
+            "label": "Imperial (°F, mph, mi)",
+            "value": "1"
+          }
+        ]
+      },
+      "place": {
+        "order": 102,
+        "text": "Place (e.g. Hamburg)",
+        "type": "textinput",
+        "value": ""
+      },
+      "theme": {
+        "order": 103,
+        "text": "Color scheme",
+        "type": "combo",
+        "value": "0",
+        "options": [
+          {
+            "label": "Amber",
+            "value": "0"
+          },
+          {
+            "label": "Blue",
+            "value": "1"
+          },
+          {
+            "label": "Grey",
+            "value": "2"
+          },
+          {
+            "label": "Steel blue",
+            "value": "3"
+          }
+        ]
+      },
+      "ui": {
+        "order": 104,
+        "text": "Interface size (%)",
+        "type": "slider",
+        "value": 80,
+        "min": 50,
+        "max": 130,
+        "fraction": false,
+        "step": 5
+      },
+      "range": {
+        "order": 105,
+        "text": "Radar range (km)",
+        "type": "slider",
+        "value": 120,
+        "min": 20,
+        "max": 180,
+        "fraction": false,
+        "step": 10
+      },
+      "adsbProxy": {
+        "order": 106,
+        "text": "ADS-B proxy URL (adsb.php)",
+        "type": "textinput",
+        "value": ""
+      },
+      "iconCols": {
+        "order": 107,
+        "text": "Icon zone: number of columns (0 = off)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 10,
+        "fraction": false,
+        "step": 1
+      },
+      "iconCellW": {
+        "order": 108,
+        "text": "Icon zone: column width (Windows pixels)",
+        "type": "slider",
+        "value": 118,
+        "min": 40,
+        "max": 300,
+        "fraction": false,
+        "step": 1
+      },
+      "iconCellH": {
+        "order": 109,
+        "text": "Icon zone: row height (Windows pixels)",
+        "type": "slider",
+        "value": 93,
+        "min": 40,
+        "max": 300,
+        "fraction": false,
+        "step": 1
+      },
+      "iconGrid": {
+        "order": 110,
+        "text": "Show calibration grid",
+        "type": "bool",
+        "value": false
+      },
+      "zoneFrame": {
+        "order": 111,
+        "text": "Frame around the icon zone",
+        "type": "bool",
+        "value": true
+      },
+      "taskbar": {
+        "order": 112,
+        "text": "Bottom gap for the taskbar (% of height)",
+        "type": "slider",
+        "value": 3.3,
+        "min": 0,
+        "max": 8,
+        "fraction": true,
+        "step": 0.1,
+        "precision": 3
+      },
+      "dim": {
+        "order": 113,
+        "text": "Brightness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 100,
+        "fraction": false,
+        "step": 5
+      },
+      "anim": {
+        "order": 114,
+        "text": "Animations (number cascade, running lights, blinking)",
+        "type": "bool",
+        "value": true
+      }
+    }
+  }
+}
